@@ -1,4 +1,4 @@
-# Cloudboosta WordPress Deployment with Docker Compose
+# WordPress Deployment with Docker Compose
 
 ## Project Overview
 
@@ -48,10 +48,10 @@ http://localhost:8080
 
 The application uses environment variables stored in the `.env` file:
 
-MYSQL_ROOT_PASSWORD
-MYSQL_DATABASE
-MYSQL_USER
-MYSQL_PASSWORD
+- MYSQL_ROOT_PASSWORD
+- MYSQL_DATABASE
+- MYSQL_USER
+- MYSQL_PASSWORD
 
 This prevents hardcoding credentials inside the compose file.
 
