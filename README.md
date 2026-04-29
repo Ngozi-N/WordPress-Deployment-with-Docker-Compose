@@ -29,7 +29,7 @@ The setup ensures:
 - WordPress (Official Image)
 - MySQL 8.0
 
-## How to Run the Project
+## How to Run this Project
 
 1. Clone the repository
 
